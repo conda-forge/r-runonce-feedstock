@@ -3,7 +3,7 @@
 
 package:
   name: r-runonce
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1a85ea78f5a4ee2c4eeb5c91618aa54a17b26c2fc7b98fcc96cb658a30deb212
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
